@@ -2,6 +2,8 @@
 
 Home Lite is an offline, glass-inspired Android TV launcher developed after customizing a TV with [CleanYourTV](https://github.com/Gathin23/cleanyourtv). It has a dark crimson and midnight wallpaper, a clock and date, a floating app dock and a shared moving glass lens that responds to the remote.
 
+![Home Lite on a physical Android 9 TV](docs/home.png)
+
 ## Features
 
 - App banners from the apps installed on the TV, with Netflix, YouTube, Spotify and Play Store prioritized when available.
